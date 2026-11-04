@@ -1,4 +1,4 @@
-package com.example.thecheezery.view.navigation
+package com.example.thecheezery.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier

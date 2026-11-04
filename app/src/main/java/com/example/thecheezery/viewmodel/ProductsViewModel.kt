@@ -6,7 +6,7 @@ import androidx.navigation.toRoute
 import com.example.thecheezery.model.domain.Category
 import com.example.thecheezery.model.domain.Product
 import com.example.thecheezery.model.domain.data.ProductRepository
-import com.example.thecheezery.view.navigation.Routes
+import com.example.thecheezery.navigation.Routes
 
 class ProductsViewModel(savedStateHandle: SavedStateHandle) : ViewModel() {
 

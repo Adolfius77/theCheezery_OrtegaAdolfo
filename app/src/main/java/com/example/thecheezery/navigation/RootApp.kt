@@ -1,4 +1,4 @@
-package com.example.thecheezery.view.navigation
+package com.example.thecheezery.navigation
 
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
