@@ -1,4 +1,4 @@
-package com.example.thecheezery.domain
+package com.example.thecheezery.model.domain
 
 data class Product(val name: String = "",
                    val price: Float = 0F,

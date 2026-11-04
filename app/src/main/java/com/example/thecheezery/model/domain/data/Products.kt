@@ -1,7 +1,7 @@
-package com.example.thecheezery.data
+package com.example.thecheezery.model.domain.data
 
 import com.example.thecheezery.R
-import com.example.thecheezery.domain.Product
+import com.example.thecheezery.model.domain.Product
 
 val coldDrinks =  listOf<Product>(
     Product("Caramel Frap", 5.0f, R.drawable.caramel_frap, "Caramel syrup meets coffee, milk and ice and whipped cream and buttery caramel sauce layer the love on top." ),
