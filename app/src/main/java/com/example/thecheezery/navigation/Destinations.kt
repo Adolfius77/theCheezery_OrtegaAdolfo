@@ -8,6 +8,7 @@ import com.example.thecheezery.view.screens.Login
 import com.example.thecheezery.view.screens.Menu
 import com.example.thecheezery.view.screens.Products
 import com.example.thecheezery.view.screens.Welcome
+import com.example.thecheezery.view.screens.agregarCombo
 import com.example.thecheezery.viewmodel.CartViewModel
 
 
@@ -26,10 +27,15 @@ fun NavGraphBuilder.loginDestination(onLoginSuccess: () -> Unit) {
 
 fun NavGraphBuilder.menuDestination(
     onCategoryClick: (Category) -> Unit,
-    onCartClick: () -> Unit
+    onCartClick: () -> Unit,
+    onAgregarClick: () -> Unit
 ) {
     composable<Routes.Menu> {
-        Menu(onCategoryClick = onCategoryClick, onCartClick = onCartClick)
+        Menu(
+            onCategoryClick = onCategoryClick,
+            onCartClick = onCartClick,
+            onAgregarClick = onAgregarClick
+        )
     }
 }
 
@@ -42,5 +48,11 @@ fun NavGraphBuilder.productsDestination(cartViewModel: CartViewModel) {
 fun NavGraphBuilder.cartDestination(cartViewModel: CartViewModel) {
     composable<Routes.Cart> {
         Cart(cartViewModel = cartViewModel)
+    }
+}
+
+fun NavGraphBuilder.agregarDestination(onComboAdded: () -> Unit) {
+    composable<Routes.Agregar> {
+        agregarCombo(onComboAdded = onComboAdded)
     }
 }

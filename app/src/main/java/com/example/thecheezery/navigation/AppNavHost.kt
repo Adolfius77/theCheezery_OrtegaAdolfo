@@ -29,7 +29,11 @@ fun AppNavHost(
         )
         menuDestination(
             onCategoryClick = { category -> navController.navigate(Routes.Products(category.name)) },
-            onCartClick = { navController.navigate(Routes.Cart) }
+            onCartClick = { navController.navigate(Routes.Cart) },
+            onAgregarClick = { navController.navigate(Routes.Agregar) }
+        )
+        agregarDestination(
+            onComboAdded = { navController.popBackStack() }
         )
         productsDestination(cartViewModel = cartViewModel)
         cartDestination(cartViewModel = cartViewModel)

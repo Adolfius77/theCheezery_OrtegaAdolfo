@@ -19,4 +19,8 @@ sealed interface Routes {
 
     @Serializable
     data object Cart : Routes
+    @Serializable
+    data object Agregar : Routes
+
 }
+

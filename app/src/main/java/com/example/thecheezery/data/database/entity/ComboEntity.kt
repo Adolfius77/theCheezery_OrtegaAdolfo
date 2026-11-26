@@ -1,8 +1,10 @@
-package com.example.thecheezery.model.domain.database.entity.dao.relation
+package com.example.thecheezery.data.database.entity
 
 import androidx.room.ColumnInfo
+import androidx.room.Entity
 import androidx.room.PrimaryKey
 
+@Entity(tableName = "combos")
 data class ComboEntity (
     @PrimaryKey(autoGenerate = true)
     @ColumnInfo(name = "idCombo")
@@ -14,5 +16,3 @@ data class ComboEntity (
     @ColumnInfo(name = "priceCombo")
     val price: Float
 )
-
-

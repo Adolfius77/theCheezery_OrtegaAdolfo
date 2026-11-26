@@ -55,10 +55,11 @@ fun Products(
     productsViewModel: ProductsViewModel = viewModel()
 ) {
     val cartState by cartViewModel.uiState.collectAsState()
+    val products by productsViewModel.products.collectAsState()
 
     ProductsContent(
         title = productsViewModel.title,
-        products = productsViewModel.products,
+        products = products,
         cartItems = cartState.items,
         onAddToCart = cartViewModel::addProduct,
         modifier = modifier

@@ -1,4 +1,4 @@
-package com.example.thecheezery.model.domain.database.entity
+package com.example.thecheezery.data.database.entity
 
 import androidx.room.ColumnInfo
 import androidx.room.Entity
@@ -23,5 +23,3 @@ data class ProductEntity (
     @ColumnInfo(name = "descriptionProduct")
     val description: String? = null
 )
-
-

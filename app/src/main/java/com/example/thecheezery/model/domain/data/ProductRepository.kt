@@ -10,5 +10,6 @@ object ProductRepository {
         Category.COLD_DRINKS -> coldDrinks
         Category.SALTIES -> salties
         Category.SWEETS -> sweets
+        Category.COMBOS -> emptyList()
     }
 }

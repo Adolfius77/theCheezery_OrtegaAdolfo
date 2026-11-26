@@ -41,7 +41,8 @@ private data class MenuOption(val label: String, val onClick: () -> Unit)
 fun Menu(
     modifier: Modifier = Modifier,
     onCategoryClick: (Category) -> Unit = {},
-    onCartClick: () -> Unit = {}
+    onCartClick: () -> Unit = {},
+    onAgregarClick: () -> Unit = {}
 ) {
     Column(
         modifier = modifier.fillMaxWidth()
@@ -87,7 +88,7 @@ fun Menu(
                 options = listOf(
                     MenuOption("Hot drinks") { onCategoryClick(Category.HOT_DRINKS) },
                     MenuOption("Salties") { onCategoryClick(Category.SALTIES) },
-                    MenuOption("Combos") {}
+                    MenuOption("Combos") { onCategoryClick(Category.COMBOS) }
                 ),
                 modifier = Modifier.weight(1f)
             )
@@ -95,7 +96,7 @@ fun Menu(
                 options = listOf(
                     MenuOption("Cold drinks") { onCategoryClick(Category.COLD_DRINKS) },
                     MenuOption("Sweets") { onCategoryClick(Category.SWEETS) },
-                    MenuOption("Add new product") {}
+                    MenuOption("Add new product") { onAgregarClick() }
                 ),
                 modifier = Modifier.weight(1f)
             )
